@@ -1,35 +1,83 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Defrian — Portfolio</title>
+  <title>Defrian Supriady — Technical Project Manager | PMO &amp; Delivery</title>
+  <meta
+    name="description"
+    content="Technical Project Manager with 10+ years of experience delivering enterprise software, Allegro CTRM/ETRM, Telco AdTech/MarTech, and GenAI platforms across global teams."
+  />
+  <meta property="og:title" content="Defrian Supriady — Technical Project Manager" />
+  <meta
+    property="og:description"
+    content="10+ years delivering enterprise software, ETRM/CTRM, Telco AdTech, and GenAI platforms from requirements through go-live and post go-live hypercare."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nairfed.github.io/myporto/" />
+  <meta property="og:image" content="https://nairfed.github.io/myporto/assets/profile.jpg" />
+  <meta property="og:image:width" content="460" />
+  <meta property="og:image:height" content="460" />
+  <meta property="og:image:alt" content="Portrait of Defrian Supriady" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://nairfed.github.io/myporto/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2232%22 fill=%22%231d5c4d%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2230%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EDS%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#f5f3ee" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#hero" class="logo">defrian<span>.</span></a>
+  <div class="bg-backdrop" aria-hidden="true"></div>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+  <header class="navbar">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">DS</span>
+        <span class="logo-text">Defrian Supriady</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#summary">Summary</a>
+        <a href="#experience">Experience</a>
+        <a href="#case-studies">Case Studies</a>
         <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">
-          <span id="themeIcon">☀️</span>
+        <a
+          href="assets/Defrian_Supriady_Resume.pdf"
+          download="Defrian_Supriady_Resume.pdf"
+          class="btn btn-sm btn-primary nav-cv-btn"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Resume PDF
+        </a>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
         </button>
-        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Buka menu">
-          ☰
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
         </button>
       </div>
     </div>
@@ -38,193 +86,651 @@
   <main>
     <!-- Hero -->
     <section id="hero" class="hero container">
-      <div class="badge">
-        <span class="dot"></span>
-        Available for freelance &amp; collaboration
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Technical PM / Delivery Lead &middot; Jakarta or Remote</span>
+          </div>
+
+          <h1>Defrian Supriady</h1>
+          <p class="hero-role">Technical Project Manager <em>&amp; Delivery Lead</em></p>
+
+          <p class="hero-desc">
+            10+ years leading enterprise software, energy trading (CTRM/ETRM), telco AdTech/MarTech,
+            and GenAI platforms&mdash;from requirements and multi-vendor PMO through go-live and
+            post go-live hypercare.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              href="assets/Defrian_Supriady_Resume.pdf"
+              download="Defrian_Supriady_Resume.pdf"
+              class="btn btn-primary"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download CV (PDF)
+            </a>
+            <a
+              href="https://www.linkedin.com/in/defrian-supriady-54b35285/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn Profile &nearr;
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="snapshot-card" aria-label="Executive profile snapshot">
+          <figure class="hero-photo">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Defrian Supriady"
+              width="460"
+              height="460"
+              loading="eager"
+            />
+          </figure>
+          <p class="snapshot-eyebrow">At a glance</p>
+
+          <dl class="snapshot-list">
+            <div>
+              <dt>Current</dt>
+              <dd>PM @ Insignia &middot; Telkomsel</dd>
+            </div>
+            <div>
+              <dt>Experience</dt>
+              <dd>10+ Years (PMO, ETRM, Engineering)</dd>
+            </div>
+            <div>
+              <dt>Core Domains</dt>
+              <dd>Telco AdTech &middot; GenAI &middot; Allegro ETRM</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Bekasi, Indonesia (UTC+7)</dd>
+            </div>
+            <div>
+              <dt>Work Mode</dt>
+              <dd>On-site / Hybrid (Jakarta) or Remote</dd>
+            </div>
+          </dl>
+
+          <div class="snapshot-footer">
+            <span>C#/.NET</span>
+            <span>SQL / Oracle</span>
+            <span>Jira &amp; AzDO</span>
+            <span>Agile / SAFe</span>
+          </div>
+        </aside>
       </div>
-      <h1>
-        Halo, saya <span class="accent">Defrian</span>.<br />
-        Membangun produk web yang simpel &amp; fungsional.
-      </h1>
-      <p class="hero-desc">
-        Web Developer &amp; UI Builder yang fokus pada antarmuka yang bersih, cepat,
-        dan mudah digunakan. <em>(Teks ini masih placeholder — bisa disesuaikan nanti.)</em>
-      </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">Lihat Projects</a>
-        <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+
+      <!-- Architectural KPI Bar -->
+      <div class="kpi-bar" aria-label="Key career metrics">
+        <div class="kpi-item">
+          <span class="kpi-num">10+ yrs</span>
+          <span class="kpi-label">Enterprise software, PMO &amp; delivery track record</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-num">99.95%</span>
+          <span class="kpi-label">GenAI platform availability in post go-live hypercare</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-num">~3 wks</span>
+          <span class="kpi-label">Faster avg. ETRM delivery via scope governance</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-num">3 Regions</span>
+          <span class="kpi-label">Global remote leadership (US, Europe &amp; APAC)</span>
+        </div>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section container">
-      <div class="section-header">
-        <span class="section-label">Tentang Saya</span>
-        <h2>Ringkas &amp; Fokus pada Hasil</h2>
+    <!-- Summary -->
+    <section id="summary" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">01 / Executive Summary</span>
+        <h2>Bridging Business Strategy, Multi-Vendor Teams &amp; Engineering</h2>
       </div>
-      <div class="about-grid">
-        <div class="card about-text">
-          <p>
-            Saya suka mengubah ide menjadi aplikasi web yang rapi dan nyaman dipakai.
-            Mulai dari perancangan tampilan, penulisan kode frontend, sampai integrasi
-            API sederhana.
+
+      <div class="summary-grid">
+        <div class="summary-body">
+          <p class="lead-quote">
+            Hands-on engineering roots in <strong>C#/.NET and SQL</strong> paired with over a decade
+            of delivery leadership&mdash;enabling accurate estimation, clear technical specs, and calm
+            execution under high-stakes enterprise deadlines.
           </p>
           <p>
-            Saat ini sedang mengeksplorasi workflow development modern dan membangun
-            beberapa side project untuk mengasah skill.
+            Spent <strong>6.5 years working fully remote</strong> for Allegro (ION Group), managing
+            concurrent CTRM/ETRM implementations for global energy leaders including AES Corp, Neste,
+            Vistra, and CF Industries across US, European, and APAC time zones.
+          </p>
+          <p>
+            Currently leads a multi-vendor PMO (coordinating Deloitte, Eluon, and internal engineering)
+            and post go-live hypercare of GenAI platforms for Telkomsel&mdash;owning master schedules, SRS, MOP,
+            SLA governance, and BAU transitions.
           </p>
         </div>
-        <div class="stats-grid">
-          <div class="card stat-card">
-            <span class="stat-num">3+</span>
-            <span class="stat-label">Tahun Belajar &amp; Eksplorasi</span>
-          </div>
-          <div class="card stat-card">
-            <span class="stat-num">10+</span>
-            <span class="stat-label">Project Selesai</span>
-          </div>
-          <div class="card stat-card">
-            <span class="stat-num">100%</span>
-            <span class="stat-label">Fokus ke Detail</span>
-          </div>
+
+        <div class="summary-sidebar">
+          <h3>Recruiter Checklist</h3>
+          <ul class="checklist">
+            <li>
+              <span class="check-label">Target Roles</span>
+              <span class="check-val">Technical PM, PMO Lead, Delivery Lead, Technical Consultant, Technical Account Manager</span>
+            </li>
+            <li>
+              <span class="check-label">Industries</span>
+              <span class="check-val">Telco, GenAI, Energy Trading, Enterprise Software</span>
+            </li>
+            <li>
+              <span class="check-label">Languages</span>
+              <span class="check-val">Indonesian (Native) &middot; English (Professional) &middot; Japanese (Basic)</span>
+            </li>
+            <li>
+              <span class="check-label">Email</span>
+              <span class="check-val">defady92@gmail.com</span>
+            </li>
+            <li>
+              <span class="check-label">Phone / WA</span>
+              <span class="check-val">WhatsApp button below</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section container">
-      <div class="section-header row-between">
+    <!-- Experience Timeline -->
+    <section id="experience" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">02 / Career Track</span>
+        <h2>Professional Experience</h2>
+      </div>
+
+      <div class="timeline-list">
+        <article class="timeline-item is-current">
+          <div class="timeline-meta">
+            <span class="timeline-date">Mar 2026 &ndash; Present</span>
+            <span class="timeline-company">Insignia</span>
+            <span class="timeline-tag">Telkomsel Account</span>
+          </div>
+          <div class="timeline-axis" aria-hidden="true">
+            <span class="timeline-node"></span>
+          </div>
+          <div class="timeline-content">
+            <h3>Project Manager</h3>
+            <ul class="timeline-bullets">
+              <li>
+                Lead the PMO for <strong>Telkomsel AdsTech Solution (TAS)</strong>, coordinating internal
+                engineering, partners (Deloitte, Eluon), and Telkomsel teams across <strong>4 parallel
+                workstreams</strong>.
+              </li>
+              <li>
+                Own the master schedule, Software Requirements Specification (SRS), Method of Procedure (MOP),
+                and interface specs; delivered TAS <strong>on schedule despite a 3-week partner delay</strong>
+                through proactive RAID and dependency control.
+              </li>
+              <li>
+                Delivered the <strong>Telkomsel Marketing Automation (TMA)</strong> platform end-to-end
+                (recurring campaign automation, blacklist management, control groups).
+              </li>
+              <li>
+                Supervise L2 operations &amp; post go-live hypercare for <strong>Telkomsel GenAI products</strong>
+                (multi-model LLM chat &amp; Dify AI platform), sustaining <strong>99.95% availability</strong>
+                (Nov 2026) against &lt;2h Critical / &lt;4h High / &lt;8h Medium SLAs and driving BAU handover.
+              </li>
+            </ul>
+            <div class="inline-tags">
+              <span>Multi-vendor PMO</span>
+              <span>SRS &amp; MOP</span>
+              <span>GenAI Hypercare</span>
+              <span>Executive Reporting</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Sep 2019 &ndash; Mar 2026</span>
+            <span class="timeline-company">Allegro Development Corp. (ION Group)</span>
+            <span class="timeline-tag">Global Remote</span>
+          </div>
+          <div class="timeline-axis" aria-hidden="true">
+            <span class="timeline-node"></span>
+          </div>
+          <div class="timeline-content">
+            <h3>Technical Consultant (Project &amp; Delivery Lead)</h3>
+            <ul class="timeline-bullets">
+              <li>
+                Managed <strong>3+ concurrent</strong> enterprise Allegro CTRM/ETRM implementations for
+                global energy clients: <strong>AES Corp, Neste, CF Industries, Vistra, BKW Group, and The
+                Energy Authority</strong>.
+              </li>
+              <li>
+                Led cross-functional teams of <strong>5&ndash;10 people</strong> remotely across US,
+                European, and APAC time zones.
+              </li>
+              <li>
+                Shortened delivery timelines by <strong>~3 weeks on average</strong> and minimized rework
+                by establishing clear pre-build requirements and acceptance criteria.
+              </li>
+              <li>
+                Built custom Allegro modules in <strong>C#, SQL Server, and Oracle</strong> (Deal-to-Cash,
+                trades, settlement, valuation); planned database upgrades, migrations, and SSRS/Crystal Reports.
+              </li>
+            </ul>
+            <div class="inline-tags">
+              <span>Allegro ETRM/CTRM</span>
+              <span>C# / SQL / Oracle</span>
+              <span>Data Migration</span>
+              <span>Deal-to-Cash</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Jan 2018 &ndash; Sep 2019</span>
+            <span class="timeline-company">EDMI</span>
+            <span class="timeline-tag">Smart Metering</span>
+          </div>
+          <div class="timeline-axis" aria-hidden="true">
+            <span class="timeline-node"></span>
+          </div>
+          <div class="timeline-content">
+            <h3>Software Engineer</h3>
+            <ul class="timeline-bullets">
+              <li>
+                Built a C#/.NET meter calibration platform testing <strong>48 devices in parallel</strong>,
+                increasing manufacturing throughput <strong>3x</strong>.
+              </li>
+              <li>
+                Developed a mass firmware upgrade tool, cutting field service time from <strong>2 hours to
+                30 minutes</strong> per batch.
+              </li>
+              <li>
+                Delivered DLMS meter configuration software, an ASMX licence-key web service, and an
+                ASP.NET key management portal.
+              </li>
+            </ul>
+            <div class="inline-tags">
+              <span>C# / .NET</span>
+              <span>ASP.NET / ASMX</span>
+              <span>DLMS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Feb 2014 &ndash; Jan 2018</span>
+            <span class="timeline-company">EPSON (Seiko Epson Group)</span>
+            <span class="timeline-tag">Japan &amp; Indonesia</span>
+          </div>
+          <div class="timeline-axis" aria-hidden="true">
+            <span class="timeline-node"></span>
+          </div>
+          <div class="timeline-content">
+            <h3>Firmware Project Manager</h3>
+            <ul class="timeline-bullets">
+              <li>
+                Led firmware delivery for <strong>5+ global printer product launches</strong> as Model
+                Promotion Leader across development, QA, and production readiness.
+              </li>
+              <li>
+                Owned ESC/P-R, AirPrint, PostScript, and PCL firmware modules across product cycles.
+              </li>
+              <li>
+                Completed <strong>12 months of on-the-job training</strong> at Seiko Epson headquarters in
+                Nagano, Japan (2014&ndash;2015).
+              </li>
+            </ul>
+            <div class="inline-tags">
+              <span>Firmware Release</span>
+              <span>Cross-Border QA</span>
+              <span>Product Launches</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="case-studies" class="section container reveal">
+      <div class="section-head row-between">
         <div>
-          <span class="section-label">Karya Pilihan</span>
-          <h2>Projects</h2>
+          <span class="section-kicker">03 / Selected Initiatives</span>
+          <h2>Delivery Case Studies</h2>
         </div>
-        <div class="filter-group" id="projectFilters">
-          <button class="filter-btn active" data-filter="all">Semua</button>
-          <button class="filter-btn" data-filter="web">Web App</button>
-          <button class="filter-btn" data-filter="ui">UI Design</button>
-          <button class="filter-btn" data-filter="tools">Tools</button>
+        <div class="filter-group" id="projectFilters" role="group" aria-label="Filter case studies by domain">
+          <button class="filter-btn active" data-filter="all">All (4)</button>
+          <button class="filter-btn" data-filter="telco">Telco &amp; GenAI</button>
+          <button class="filter-btn" data-filter="etrm">Enterprise ETRM</button>
+          <button class="filter-btn" data-filter="engineering">Engineering</button>
         </div>
       </div>
 
-      <div class="projects-grid" id="projectsGrid">
-        <article class="card project-card" data-category="web">
-          <div class="project-top">
-            <span class="project-tag">Web App</span>
-            <span class="project-year">2026</span>
+      <div class="cases-grid" id="projectsGrid">
+        <article class="case-card" data-category="telco">
+          <div class="case-banner">
+            <span class="case-metric">On-Schedule Delivery &middot; 4 Workstreams</span>
+            <span class="case-year">2026</span>
           </div>
-          <h3>TaskFlow Minimalist</h3>
-          <p>
-            Aplikasi manajemen tugas ringan di browser dengan drag-and-drop dan
-            penyimpanan lokal otomatis.
-          </p>
-          <div class="tech-list">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-          <div class="project-links">
-            <a href="#" onclick="return false;">Live Demo ↗</a>
-            <a href="#" onclick="return false;">Source Code ↗</a>
-          </div>
-        </article>
-
-        <article class="card project-card" data-category="ui">
-          <div class="project-top">
-            <span class="project-tag">UI Design</span>
-            <span class="project-year">2026</span>
-          </div>
-          <h3>FinTrack Dashboard</h3>
-          <p>
-            Konsep dashboard pencatatan keuangan pribadi dengan grafik ringkas dan
-            dukungan dark/light mode.
-          </p>
-          <div class="tech-list">
-            <span>Figma</span>
-            <span>Responsive UI</span>
-            <span>CSS Grid</span>
-          </div>
-          <div class="project-links">
-            <a href="#" onclick="return false;">Preview ↗</a>
-            <a href="#" onclick="return false;">Case Study ↗</a>
+          <div class="case-body">
+            <span class="case-domain">Telco AdTech &amp; MarTech</span>
+            <h3>Telkomsel AdsTech (TAS) &amp; TMA Platform</h3>
+            <div class="case-steps">
+              <div>
+                <span class="step-label">Challenge</span>
+                <p>Align internal teams, Deloitte, Eluon, and Telkomsel across 4 parallel workstreams despite a 3-week partner delay.</p>
+              </div>
+              <div>
+                <span class="step-label">Execution</span>
+                <p>Owned Master Schedule, SRS, MOP, interface specs, and active cross-workstream RAID dependency mitigation.</p>
+              </div>
+              <div class="step-impact">
+                <span class="step-label">Outcome</span>
+                <p>Delivered TAS on schedule and launched TMA end-to-end (campaign automation, blacklists, control groups).</p>
+              </div>
+            </div>
+            <div class="inline-tags">
+              <span>Multi-vendor PMO</span>
+              <span>SRS &amp; MOP</span>
+              <span>RAID Control</span>
+            </div>
           </div>
         </article>
 
-        <article class="card project-card" data-category="tools">
-          <div class="project-top">
-            <span class="project-tag">Tools</span>
-            <span class="project-year">2025</span>
+        <article class="case-card" data-category="telco">
+          <div class="case-banner">
+            <span class="case-metric">99.95% Availability &middot; Post Go-Live Hypercare</span>
+            <span class="case-year">2026</span>
           </div>
-          <h3>QuickNotes CLI &amp; Web</h3>
-          <p>
-            Catatan cepat berbasis Markdown untuk menyimpan snippet kode dan checklist
-            harian secara offline.
-          </p>
-          <div class="tech-list">
-            <span>JavaScript</span>
-            <span>LocalStorage</span>
-            <span>Markdown</span>
+          <div class="case-body">
+            <span class="case-domain">GenAI Platform Operations</span>
+            <h3>Telkomsel GenAI Hypercare &amp; BAU Handover</h3>
+            <div class="case-steps">
+              <div>
+                <span class="step-label">Challenge</span>
+                <p>Stabilize production multi-model LLM chat and Dify-based AI platforms under strict telco restoration SLAs.</p>
+              </div>
+              <div>
+                <span class="step-label">Execution</span>
+                <p>Supervised L2 operations, incident triage, SLA tracking, and structured knowledge transfer into BAU operations.</p>
+              </div>
+              <div class="step-impact">
+                <span class="step-label">Outcome</span>
+                <p>Sustained 99.95% uptime (Nov 2026) meeting &lt;2h Critical, &lt;4h High, and &lt;8h Medium SLAs.</p>
+              </div>
+            </div>
+            <div class="inline-tags">
+              <span>LLM &amp; Dify</span>
+              <span>L2 Operations</span>
+              <span>SLA Governance</span>
+            </div>
           </div>
-          <div class="project-links">
-            <a href="#" onclick="return false;">Live Demo ↗</a>
-            <a href="#" onclick="return false;">GitHub ↗</a>
+        </article>
+
+        <article class="case-card" data-category="etrm">
+          <div class="case-banner">
+            <span class="case-metric">~3 Weeks Faster &middot; 6 Global Clients</span>
+            <span class="case-year">2019&ndash;2026</span>
+          </div>
+          <div class="case-body">
+            <span class="case-domain">Enterprise CTRM / ETRM</span>
+            <h3>Global Allegro ETRM Implementations</h3>
+            <div class="case-steps">
+              <div>
+                <span class="step-label">Challenge</span>
+                <p>Run 3+ concurrent rollouts for AES Corp, Neste, Vistra, CF Industries, BKW, and TEA across US/EU/APAC time zones.</p>
+              </div>
+              <div>
+                <span class="step-label">Execution</span>
+                <p>Led 5&ndash;10 person remote teams; enforced pre-build acceptance criteria, Deal-to-Cash scope, and migration UAT.</p>
+              </div>
+              <div class="step-impact">
+                <span class="step-label">Outcome</span>
+                <p>Cut average delivery timelines by ~3 weeks while reducing rework and scope creep.</p>
+              </div>
+            </div>
+            <div class="inline-tags">
+              <span>Allegro ETRM</span>
+              <span>C# / SQL / Oracle</span>
+              <span>Global Remote</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card" data-category="engineering">
+          <div class="case-banner">
+            <span class="case-metric">3x Throughput &middot; 75% Faster Upgrades</span>
+            <span class="case-year">2014&ndash;2019</span>
+          </div>
+          <div class="case-body">
+            <span class="case-domain">Engineering &amp; Firmware</span>
+            <h3>Parallel Calibration &amp; Global Printer Launches</h3>
+            <div class="case-steps">
+              <div>
+                <span class="step-label">Challenge</span>
+                <p>Manufacturing calibration bottlenecks at EDMI and multi-module global firmware release coordination at Seiko Epson.</p>
+              </div>
+              <div>
+                <span class="step-label">Execution</span>
+                <p>Built a 48-device parallel C#/.NET calibration platform and batch upgrade tool; led 5+ Epson global printer launches.</p>
+              </div>
+              <div class="step-impact">
+                <span class="step-label">Outcome</span>
+                <p>3x manufacturing throughput, field firmware upgrades cut from 2h to 30m, and on-time global releases.</p>
+              </div>
+            </div>
+            <div class="inline-tags">
+              <span>C# / .NET</span>
+              <span>Firmware Delivery</span>
+              <span>QA &amp; Production</span>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="section container">
-      <div class="section-header">
-        <span class="section-label">Keahlian</span>
-        <h2>Tech Stack &amp; Tools</h2>
+    <!-- Core Skills -->
+    <section id="skills" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">04 / Core Competencies</span>
+        <h2>PM Governance, Technical Stack &amp; Tools</h2>
       </div>
+
       <div class="skills-grid">
-        <div class="card skill-group">
-          <h3>Frontend</h3>
+        <div class="skill-panel">
+          <div class="skill-panel-head">
+            <span class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </span>
+            <h3>Project &amp; Program Management</h3>
+          </div>
           <div class="pill-wrap">
-            <span class="pill">HTML5</span>
-            <span class="pill">CSS3 / Flexbox / Grid</span>
-            <span class="pill">JavaScript (ES6+)</span>
-            <span class="pill">Responsive Design</span>
+            <span class="pill">PMO Leadership</span>
+            <span class="pill">End-to-End Lifecycle</span>
+            <span class="pill">Program Management</span>
+            <span class="pill">Multi-Vendor &amp; Partner Mgmt</span>
+            <span class="pill">Stakeholder Alignment</span>
+            <span class="pill">Risk Management (RAID)</span>
+            <span class="pill">Master Scheduling</span>
+            <span class="pill">Go-live &amp; Cutover Planning</span>
+            <span class="pill">SLA &amp; Incident Management</span>
+            <span class="pill">Executive Reporting</span>
           </div>
         </div>
-        <div class="card skill-group">
-          <h3>Backend &amp; API</h3>
+
+        <div class="skill-panel">
+          <div class="skill-panel-head">
+            <span class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <path d="M3 10h18M9 20v-10"></path>
+              </svg>
+            </span>
+            <h3>Methodologies &amp; Artifacts</h3>
+          </div>
           <div class="pill-wrap">
-            <span class="pill">Node.js</span>
-            <span class="pill">REST API</span>
-            <span class="pill">Python Basics</span>
+            <span class="pill">Agile</span>
+            <span class="pill">Scrum</span>
+            <span class="pill">SAFe</span>
+            <span class="pill">Waterfall</span>
+            <span class="pill">Hybrid</span>
+            <span class="pill">SDLC</span>
+            <span class="pill">Requirements Analysis (SRS)</span>
+            <span class="pill">Method of Procedure (MOP)</span>
+            <span class="pill">UAT Governance</span>
           </div>
         </div>
-        <div class="card skill-group">
-          <h3>Tools &amp; Workflow</h3>
+
+        <div class="skill-panel">
+          <div class="skill-panel-head">
+            <span class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </span>
+            <h3>Technical &amp; Domain Depth</h3>
+          </div>
           <div class="pill-wrap">
-            <span class="pill">Git &amp; GitHub</span>
-            <span class="pill">VS Code</span>
-            <span class="pill">Figma</span>
-            <span class="pill">AI-Assisted Coding</span>
+            <span class="pill">C# / .NET</span>
+            <span class="pill">SQL Server</span>
+            <span class="pill">Oracle</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">System Integration</span>
+            <span class="pill">Data Migration</span>
+            <span class="pill">SSRS</span>
+            <span class="pill">Generative AI (LLM) &amp; Dify</span>
+            <span class="pill">Allegro ETRM / CTRM</span>
+            <span class="pill">Deal-to-Cash</span>
+            <span class="pill">Telco AdTech &amp; MarTech</span>
+            <span class="pill">Smart Metering</span>
+          </div>
+        </div>
+
+        <div class="skill-panel">
+          <div class="skill-panel-head">
+            <span class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </span>
+            <h3>Delivery &amp; Planning Tools</h3>
+          </div>
+          <div class="pill-wrap">
+            <span class="pill">Jira</span>
+            <span class="pill">Azure DevOps</span>
+            <span class="pill">Confluence</span>
+            <span class="pill">Microsoft Project</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials -->
+    <section id="credentials" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">05 / Credentials</span>
+        <h2>Certifications &amp; Education</h2>
+      </div>
+
+      <div class="credentials-grid">
+        <div class="cred-panel">
+          <h3>Professional Certifications</h3>
+          <ul class="cert-list">
+            <li>
+              <span class="issuer-badge">G</span>
+              <div class="cert-info">
+                <span class="cert-name">Google Project Management Professional Certificate</span>
+                <span class="cert-issuer">Google &middot; 2026</span>
+              </div>
+            </li>
+            <li>
+              <span class="issuer-badge">HC</span>
+              <div class="cert-info">
+                <span class="cert-name">Huawei Certified Cloud Developer Associate (HCCDA) &ndash; Tech Essentials</span>
+                <span class="cert-issuer">Huawei Cloud &middot; 2026</span>
+              </div>
+            </li>
+            <li>
+              <span class="issuer-badge">IBM</span>
+              <div class="cert-info">
+                <span class="cert-name">IBM Introduction to Scrum Master Profession</span>
+                <span class="cert-issuer">IBM &middot; 2025</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cred-panel">
+          <h3>Education &amp; Languages</h3>
+          <div class="edu-item">
+            <span class="issuer-badge edu">B.Eng</span>
+            <div class="cert-info">
+              <span class="cert-name">Bachelor of Engineering, Electrical &amp; Electronics Engineering</span>
+              <span class="cert-issuer">Institut Teknologi PLN, Jakarta, Indonesia &middot; 2013</span>
+            </div>
+          </div>
+
+          <div class="lang-section">
+            <span class="lang-heading">Working Languages</span>
+            <div class="pill-wrap">
+              <span class="pill">Indonesian (Native)</span>
+              <span class="pill">English (Professional)</span>
+              <span class="pill">Japanese (Basic)</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section container">
-      <div class="card contact-card">
-        <span class="section-label">Kontak</span>
-        <h2>Tertarik kerja bareng atau diskusi?</h2>
+    <section id="contact" class="section container reveal">
+      <div class="contact-banner">
+        <span class="section-kicker">06 / Direct Contact</span>
+        <h2>Hiring a Technical Project Manager or Delivery Lead?</h2>
         <p>
-          Kirim email langsung atau mampir ke profil sosial saya di bawah ini.
+          Available for on-site or hybrid roles in Jakarta, as well as global remote teams.
+          Reach out directly or download my full resume PDF.
         </p>
         <div class="contact-actions">
-          <button class="btn btn-primary" id="copyEmailBtn" data-email="emailkamu@example.com">
-            Copy Email (emailkamu@example.com)
+          <button class="btn btn-primary" id="copyEmailBtn" data-email="defady92@gmail.com">
+            Copy Email (defady92@gmail.com)
           </button>
-          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">
-            GitHub
+          <a
+            href="https://www.linkedin.com/in/defrian-supriady-54b35285/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            LinkedIn &nearr;
           </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">
-            LinkedIn
+          <button
+            type="button"
+            class="btn btn-secondary"
+            id="waBtn"
+            data-wa="ODA4NzE0MzEzNTgyNg=="
+          >
+            Chat on WhatsApp &nearr;
+          </button>
+          <a
+            href="assets/Defrian_Supriady_Resume.pdf"
+            download="Defrian_Supriady_Resume.pdf"
+            class="btn btn-secondary"
+          >
+            Download CV (PDF)
           </a>
         </div>
         <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
@@ -234,8 +740,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Defrian. Dibuat dengan HTML, CSS &amp; JS.</span>
-      <a href="#hero">Kembali ke atas ↑</a>
+      <span>&copy; <span id="year"></span> Defrian Supriady &middot; Technical Project Manager</span>
+      <a href="#hero">Back to top &uarr;</a>
     </div>
   </footer>
 
