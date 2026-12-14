@@ -354,11 +354,6 @@ html[data-theme="light"] .icon-sun {
 }
 
 /* At-a-glance */
-.snapshot-card {
-  border-top: 1px solid var(--rule-strong);
-  padding-top: 16px;
-}
-
 .snapshot-eyebrow {
   font-family: var(--mono);
   font-size: 0.72rem;
@@ -370,7 +365,7 @@ html[data-theme="light"] .icon-sun {
 
 .snapshot-list div {
   display: grid;
-  grid-template-columns: 110px 1fr;
+  grid-template-columns: 124px 1fr;
   gap: 12px;
   padding: 11px 0;
   border-bottom: 1px solid var(--rule);
@@ -1040,8 +1035,11 @@ html[data-theme="light"] .icon-sun {
   color: var(--text);
 }
 
-.reveal {
-  opacity: 1;
+.footer-updated {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
 }
 
 /* ---------- Responsive ---------- */
@@ -1241,11 +1239,6 @@ html[data-theme="light"] .icon-sun {
 /* ---------- Hero photo ---------- */
 .hero-grid {
   align-items: center;
-}
-
-.snapshot-card {
-  border-top: none;
-  padding-top: 0;
 }
 
 .hero-photo {
@@ -1535,6 +1528,304 @@ html[data-theme="light"] .icon-sun {
   }
 
   .scroll-progress {
+    display: none;
+  }
+}
+
+/* ==========================================================
+   Positioning, credibility and contact additions
+   ========================================================== */
+
+/* Hero positioning line */
+.hero-role:has(+ .hero-positioning) {
+  margin-bottom: 12px;
+}
+
+.hero-positioning {
+  max-width: 600px;
+  font-size: clamp(1.06rem, 1.5vw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text);
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+
+.js .hero-positioning {
+  animation-delay: 0.62s;
+}
+
+/* Client logo strip */
+.logo-strip {
+  margin-top: 32px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 24px;
+}
+
+.logo-strip-label {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.logo-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 22px;
+}
+
+.logo-list li {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  letter-spacing: -0.01em;
+  color: var(--text-secondary);
+  opacity: 0.85;
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.logo-list li:hover {
+  opacity: 1;
+  color: var(--text);
+}
+
+/* Case study deep dive */
+.case-dive {
+  order: 5;
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+
+.case-dive > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  min-height: 24px;
+}
+
+.case-dive > summary::-webkit-details-marker {
+  display: none;
+}
+
+.case-dive > summary::before {
+  content: "+";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: 0.7rem;
+  line-height: 1;
+  transition: transform 0.25s var(--ease-out, ease);
+}
+
+.case-dive[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.case-dive > summary:hover {
+  color: var(--text);
+}
+
+.case-dive-body {
+  display: grid;
+  gap: 9px;
+  padding-top: 12px;
+  animation: dive-in 0.4s var(--ease-out, ease) both;
+}
+
+.case-dive-body p {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.case-dive-body strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+@keyframes dive-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Recommendations */
+.quotes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.quote-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 26px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.quote-card blockquote {
+  font-family: var(--serif);
+  font-size: 1.24rem;
+  line-height: 1.4;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.quote-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+
+.quote-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.quote-org {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Placeholder state: obviously unfinished, never mistaken for a real quote */
+.quote-card.is-placeholder {
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--rule));
+  background: transparent;
+}
+
+.quote-card.is-placeholder blockquote {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  font-style: normal;
+}
+
+/* Contact form */
+.contact-form {
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid color-mix(in srgb, var(--invert-text) 18%, transparent);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+  max-width: 620px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field-wide {
+  grid-column: 1 / -1;
+}
+
+.contact-form label {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--invert-muted);
+}
+
+.contact-form input,
+.contact-form textarea {
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  color: var(--invert-text);
+  background: color-mix(in srgb, var(--invert-text) 6%, transparent);
+  border: 1px solid color-mix(in srgb, var(--invert-text) 22%, transparent);
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 100%;
+  resize: vertical;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: color-mix(in srgb, var(--invert-muted) 80%, transparent);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--invert-text) 10%, transparent);
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-hint {
+  font-size: 0.78rem;
+  color: var(--invert-muted);
+  max-width: 340px;
+  margin: 0;
+}
+
+@media (max-width: 880px) {
+  .quotes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-positioning {
+    font-size: 1.04rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-dive-body {
+    animation: none;
+  }
+}
+
+@media print {
+  .logo-strip,
+  .contact-form,
+  .case-dive {
+    display: none;
+  }
+
+  .quote-card.is-placeholder {
     display: none;
   }
 }

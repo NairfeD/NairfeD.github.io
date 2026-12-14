@@ -9,10 +9,25 @@ Personal portfolio and online resume of **Defrian Supriady**, Technical Project 
 
 Plain static site, no build step:
 
-- `index.html` — content and structure
-- `style.css` — layout, light/dark themes, motion
-- `script.js` — theme toggle, mobile menu, case-study filter, scroll reveal, contact buttons
-- `assets/` — profile photo and resume PDF
+- `index.html`: content and structure
+- `style.css`: layout, light/dark themes, motion
+- `script.js`: theme toggle, mobile menu, case-study filter, scroll reveal, contact form
+- `assets/`: profile photo and resume PDF
+- `404.html`, `robots.txt`, `sitemap.xml`: hosting extras
+
+## Content edits that need a human
+
+- **Recommendations section**: commented out in `index.html` until real quotes
+  exist. To publish, fill the two cards, delete the comment wrapper, and
+  renumber the sections that follow it (the note sits inside the comment).
+- **Availability** in the hero snapshot says *1-month notice*; update it if wrong.
+- **Timezone overlap** assumes WIB (UTC+7) working hours; recalculate if you move.
+
+## Contact form
+
+No backend. The form composes a `mailto:` so it works with zero infrastructure.
+To use a real endpoint, point `<form action>` at Formspree/Netlify Forms and
+replace the submit handler in `script.js`.
 
 ## Run locally
 

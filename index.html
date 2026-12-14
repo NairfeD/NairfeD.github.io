@@ -3,23 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Defrian Supriady — Technical Project Manager | PMO &amp; Delivery</title>
+  <title>Defrian Supriady | Technical Project Manager, PMO &amp; Delivery</title>
   <meta
     name="description"
-    content="Technical Project Manager with 10+ years of experience delivering enterprise software, Allegro CTRM/ETRM, Telco AdTech/MarTech, and GenAI platforms across global teams."
+    content="Technical Project Manager with 12+ years delivering enterprise software, Allegro CTRM/ETRM, Telco AdTech/MarTech, and GenAI platforms across global teams. Indonesia-based, open to remote (EOR/contractor)."
   />
-  <meta property="og:title" content="Defrian Supriady — Technical Project Manager" />
+  <meta property="og:site_name" content="Defrian Supriady" />
+  <meta property="og:title" content="Defrian Supriady | Technical Project Manager" />
   <meta
     property="og:description"
-    content="10+ years delivering enterprise software, ETRM/CTRM, Telco AdTech, and GenAI platforms from requirements through go-live and post go-live hypercare."
+    content="12+ years delivering enterprise software, ETRM/CTRM, Telco AdTech, and GenAI platforms from requirements through go-live and post go-live hypercare."
   />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://nairfed.github.io/" />
   <meta property="og:image" content="https://nairfed.github.io/assets/profile.jpg" />
   <meta property="og:image:width" content="460" />
   <meta property="og:image:height" content="460" />
   <meta property="og:image:alt" content="Portrait of Defrian Supriady" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Defrian Supriady | Technical Project Manager" />
+  <meta
+    name="twitter:description"
+    content="12+ years delivering enterprise software, ETRM/CTRM, Telco AdTech, and GenAI platforms across US, EU and APAC teams."
+  />
+  <meta name="twitter:image" content="https://nairfed.github.io/assets/profile.jpg" />
   <link rel="canonical" href="https://nairfed.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,7 +37,48 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2232%22 fill=%22%231d5c4d%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2230%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EDS%3C/text%3E%3C/svg%3E" />
   <meta name="theme-color" content="#f5f3ee" />
   <link rel="stylesheet" href="style.css" />
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    // Runs before paint: avoids a light-mode flash for dark-mode visitors.
+    document.documentElement.classList.add("js");
+    try {
+      var saved = localStorage.getItem("porto-theme");
+      var dark = saved
+        ? saved === "dark"
+        : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Defrian Supriady",
+      "jobTitle": "Technical Project Manager & Delivery Lead",
+      "description": "Technical Project Manager with 12+ years delivering enterprise software, ETRM/CTRM, Telco AdTech/MarTech and GenAI platforms.",
+      "url": "https://nairfed.github.io/",
+      "image": "https://nairfed.github.io/assets/profile.jpg",
+      "email": "mailto:defady92@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bekasi",
+        "addressCountry": "ID"
+      },
+      "worksFor": { "@type": "Organization", "name": "Insignia" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Institut Teknologi PLN" },
+      "sameAs": ["https://www.linkedin.com/in/defrian-supriady-54b35285/"],
+      "knowsAbout": [
+        "Project Management",
+        "Program Management",
+        "PMO Leadership",
+        "ETRM",
+        "CTRM",
+        "Generative AI",
+        "Telco AdTech",
+        "Delivery Management"
+      ],
+      "knowsLanguage": ["id", "en", "ja"]
+    }
+  </script>
 </head>
 <body>
   <div class="bg-backdrop" aria-hidden="true"></div>
@@ -65,7 +113,7 @@
           </svg>
           Resume PDF
         </a>
-        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle color theme">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" aria-pressed="false" title="Toggle color theme">
           <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -96,9 +144,13 @@
           <h1>Defrian Supriady</h1>
           <p class="hero-role">Technical Project Manager <em>&amp; Delivery Lead</em></p>
 
+          <p class="hero-positioning">
+            I take multi-vendor enterprise programmes from signed SOW to stable production.
+          </p>
+
           <p class="hero-desc">
-            10+ years leading enterprise software, energy trading (CTRM/ETRM), telco AdTech/MarTech,
-            and GenAI platforms&mdash;from requirements and multi-vendor PMO through go&#8209;live and
+            12+ years across energy trading (CTRM/ETRM), telco AdTech/MarTech, and GenAI
+            platforms, from requirements and multi-vendor PMO through go&#8209;live and
             post go&#8209;live hypercare.
           </p>
 
@@ -146,19 +198,31 @@
             </div>
             <div>
               <dt>Experience</dt>
-              <dd>10+ Years (PMO, ETRM, Engineering)</dd>
+              <dd>12+ Years (PMO, ETRM, Engineering)</dd>
             </div>
             <div>
               <dt>Core Domains</dt>
               <dd>Telco AdTech &middot; GenAI &middot; Allegro ETRM</dd>
             </div>
             <div>
-              <dt>Location</dt>
-              <dd>Bekasi, Indonesia (UTC+7)</dd>
+              <dt>Remote</dt>
+              <dd>6.5 yrs fully remote (US / EU / APAC)</dd>
             </div>
             <div>
-              <dt>Work Mode</dt>
-              <dd>On-site / Hybrid (Jakarta) or Remote</dd>
+              <dt>Based</dt>
+              <dd>Bekasi, Indonesia &middot; UTC+7</dd>
+            </div>
+            <div>
+              <dt>Overlap</dt>
+              <dd>EU 15:00&ndash;23:00 WIB &middot; US East 21:00&ndash;05:00 WIB</dd>
+            </div>
+            <div>
+              <dt>Work auth.</dt>
+              <dd>Indonesia &middot; no sponsorship &middot; EOR / contractor</dd>
+            </div>
+            <div>
+              <dt>Availability</dt>
+              <dd>Open to offers &middot; 1-month notice</dd>
             </div>
           </dl>
 
@@ -174,7 +238,7 @@
       <!-- Architectural KPI Bar -->
       <div class="kpi-bar" aria-label="Key career metrics">
         <div class="kpi-item">
-          <span class="kpi-num">10+ yrs</span>
+          <span class="kpi-num">12+ yrs</span>
           <span class="kpi-label">Enterprise software, PMO &amp; delivery track record</span>
         </div>
         <div class="kpi-item">
@@ -182,18 +246,32 @@
           <span class="kpi-label">GenAI platform availability in post go&#8209;live hypercare</span>
         </div>
         <div class="kpi-item">
-          <span class="kpi-num">~3 wks</span>
-          <span class="kpi-label">Faster avg. ETRM delivery via scope governance</span>
+          <span class="kpi-num">3 wks</span>
+          <span class="kpi-label">Faster average ETRM rollout vs. historical baseline</span>
         </div>
         <div class="kpi-item">
           <span class="kpi-num">3 Regions</span>
           <span class="kpi-label">Global remote leadership (US, Europe &amp; APAC)</span>
         </div>
       </div>
+
+      <div class="logo-strip">
+        <span class="logo-strip-label">Delivered for teams at</span>
+        <ul class="logo-list">
+          <li>Telkomsel</li>
+          <li>Deloitte</li>
+          <li>ION Group</li>
+          <li>Seiko Epson</li>
+          <li>AES Corp</li>
+          <li>Neste</li>
+          <li>Vistra</li>
+          <li>CF Industries</li>
+        </ul>
+      </div>
     </section>
 
     <!-- Summary -->
-    <section id="summary" class="section container reveal">
+    <section id="summary" class="section container">
       <div class="section-head">
         <span class="section-kicker">01 / Executive Summary</span>
         <h2>Bridging Business Strategy, Multi-Vendor Teams &amp; Engineering</h2>
@@ -202,44 +280,49 @@
       <div class="summary-grid">
         <div class="summary-body">
           <p class="lead-quote">
-            Hands-on engineering roots in <strong>C#/.NET and SQL</strong> paired with over a decade
-            of delivery leadership&mdash;enabling accurate estimation, clear technical specs, and calm
+            Hands-on engineering roots in <strong>C#/.NET and SQL</strong> paired with 12+ years
+            of delivery leadership, enabling accurate estimation, clear technical specs, and calm
             execution under high-stakes enterprise deadlines.
           </p>
           <p>
             Spent <strong>6.5 years working fully remote</strong> for Allegro (ION Group), managing
             concurrent CTRM/ETRM implementations for global energy leaders including AES Corp, Neste,
-            Vistra, and CF Industries across US, European, and APAC time zones.
+            Vistra, and CF Industries across US, European, and APAC time zones, practising the
+            overlap hours listed above every working day.
           </p>
           <p>
             Currently leads a multi-vendor PMO (coordinating Deloitte, Eluon, and internal engineering)
-            and post go&#8209;live hypercare of GenAI platforms for Telkomsel&mdash;owning master schedules, SRS, MOP,
+            and post go&#8209;live hypercare of GenAI platforms for Telkomsel, owning master schedules, SRS, MOP,
             SLA governance, and BAU transitions.
           </p>
         </div>
 
         <div class="summary-sidebar">
-          <h3>Recruiter Checklist</h3>
+          <h3>What I'm Looking For</h3>
           <ul class="checklist">
             <li>
-              <span class="check-label">Target Roles</span>
-              <span class="check-val">Technical PM, PMO Lead, Delivery Lead, Technical Consultant, Technical Account Manager</span>
+              <span class="check-label">Primary roles</span>
+              <span class="check-val">Technical Project Manager &middot; Delivery Lead</span>
             </li>
             <li>
-              <span class="check-label">Industries</span>
-              <span class="check-val">Telco, GenAI, Energy Trading, Enterprise Software</span>
+              <span class="check-label">Also open to</span>
+              <span class="check-val">PMO Lead &middot; Programme Manager</span>
+            </li>
+            <li>
+              <span class="check-label">Team shape</span>
+              <span class="check-val">Multi-vendor PMO, platform delivery, enterprise implementations</span>
+            </li>
+            <li>
+              <span class="check-label">Domains</span>
+              <span class="check-val">Telco AdTech/MarTech, GenAI, Energy Trading (ETRM), Enterprise Software</span>
+            </li>
+            <li>
+              <span class="check-label">Engagement</span>
+              <span class="check-val">Full-time remote (EOR / contractor) or hybrid Jakarta</span>
             </li>
             <li>
               <span class="check-label">Languages</span>
               <span class="check-val">Indonesian (Native) &middot; English (Professional) &middot; Japanese (Basic)</span>
-            </li>
-            <li>
-              <span class="check-label">Email</span>
-              <span class="check-val">defady92@gmail.com</span>
-            </li>
-            <li>
-              <span class="check-label">Phone / WA</span>
-              <span class="check-val">WhatsApp button below</span>
             </li>
           </ul>
         </div>
@@ -247,7 +330,7 @@
     </section>
 
     <!-- Experience Timeline -->
-    <section id="experience" class="section container reveal">
+    <section id="experience" class="section container">
       <div class="section-head">
         <span class="section-kicker">02 / Career Track</span>
         <h2>Professional Experience</h2>
@@ -272,18 +355,12 @@
                 workstreams</strong>.
               </li>
               <li>
-                Own the master schedule, Software Requirements Specification (SRS), Method of Procedure (MOP),
-                and interface specs; delivered TAS <strong>on schedule despite a 3-week partner delay</strong>
-                through proactive RAID and dependency control.
+                Delivered TAS <strong>on schedule despite a 3-week partner delay</strong>, and launched the
+                <strong>Telkomsel Marketing Automation (TMA)</strong> platform end-to-end.
               </li>
               <li>
-                Delivered the <strong>Telkomsel Marketing Automation (TMA)</strong> platform end-to-end
-                (recurring campaign automation, blacklist management, control groups).
-              </li>
-              <li>
-                Supervise L2 operations &amp; post go&#8209;live hypercare for <strong>Telkomsel GenAI products</strong>
-                (multi-model LLM chat &amp; Dify AI platform), sustaining <strong>99.95% availability</strong>
-                (Nov 2026) against &lt;2h Critical / &lt;4h High / &lt;8h Medium SLAs and driving BAU handover.
+                Supervise L2 operations &amp; post go&#8209;live hypercare for <strong>Telkomsel GenAI products</strong>,
+                sustaining <strong>99.95% availability</strong> against &lt;2h Critical / &lt;4h High / &lt;8h Medium SLAs.
               </li>
             </ul>
             <div class="inline-tags">
@@ -317,10 +394,6 @@
                 European, and APAC time zones.
               </li>
               <li>
-                Shortened delivery timelines by <strong>~3 weeks on average</strong> and minimized rework
-                by establishing clear pre-build requirements and acceptance criteria.
-              </li>
-              <li>
                 Built custom Allegro modules in <strong>C#, SQL Server, and Oracle</strong> (Deal-to-Cash,
                 trades, settlement, valuation); planned database upgrades, migrations, and SSRS/Crystal Reports.
               </li>
@@ -351,12 +424,8 @@
                 increasing manufacturing throughput <strong>3x</strong>.
               </li>
               <li>
-                Developed a mass firmware upgrade tool, cutting field service time from <strong>2 hours to
-                30 minutes</strong> per batch.
-              </li>
-              <li>
-                Delivered DLMS meter configuration software, an ASMX licence-key web service, and an
-                ASP.NET key management portal.
+                Delivered a mass firmware upgrade tool (2h to 30min per batch), DLMS meter configuration
+                software, and an ASP.NET licence-key management portal.
               </li>
             </ul>
             <div class="inline-tags">
@@ -384,11 +453,8 @@
                 Promotion Leader across development, QA, and production readiness.
               </li>
               <li>
-                Owned ESC/P-R, AirPrint, PostScript, and PCL firmware modules across product cycles.
-              </li>
-              <li>
-                Completed <strong>12 months of on-the-job training</strong> at Seiko Epson headquarters in
-                Nagano, Japan (2014&ndash;2015).
+                Owned ESC/P-R, AirPrint, PostScript, and PCL firmware modules; completed
+                <strong>12 months on-the-job training</strong> at Seiko Epson HQ in Nagano, Japan.
               </li>
             </ul>
             <div class="inline-tags">
@@ -402,17 +468,17 @@
     </section>
 
     <!-- Case Studies -->
-    <section id="case-studies" class="section container reveal">
+    <section id="case-studies" class="section container">
       <div class="section-head row-between">
         <div>
           <span class="section-kicker">03 / Selected Initiatives</span>
           <h2>Delivery Case Studies</h2>
         </div>
         <div class="filter-group" id="projectFilters" role="group" aria-label="Filter case studies by domain">
-          <button class="filter-btn active" data-filter="all">All (4)</button>
-          <button class="filter-btn" data-filter="telco">Telco &amp; GenAI</button>
-          <button class="filter-btn" data-filter="etrm">Enterprise ETRM</button>
-          <button class="filter-btn" data-filter="engineering">Engineering</button>
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All (4)</button>
+          <button class="filter-btn" data-filter="telco" aria-pressed="false">Telco &amp; GenAI</button>
+          <button class="filter-btn" data-filter="etrm" aria-pressed="false">Enterprise ETRM</button>
+          <button class="filter-btn" data-filter="engineering" aria-pressed="false">Engineering</button>
         </div>
       </div>
 
@@ -428,7 +494,7 @@
             <div class="case-steps">
               <div>
                 <span class="step-label">Challenge</span>
-                <p>Align internal teams, Deloitte, Eluon, and Telkomsel across 4 parallel workstreams despite a 3-week partner delay.</p>
+                <p>Align internal teams, Deloitte, Eluon, and Telkomsel across 4 parallel workstreams against a fixed go-live date. Then a partner slipped three weeks on an interface dependency.</p>
               </div>
               <div>
                 <span class="step-label">Execution</span>
@@ -444,6 +510,15 @@
               <span>SRS &amp; MOP</span>
               <span>RAID Control</span>
             </div>
+            <details class="case-dive">
+              <summary>How it actually went</summary>
+              <div class="case-dive-body">
+                <p><strong>Constraint.</strong> Go-live was fixed by the client. The delayed dependency sat on the interface layer, which everything downstream needed.</p>
+                <p><strong>Options on the table.</strong> (1) Move go-live. (2) Cut scope to the core journey and defer secondary automation. (3) Re-sequence: pull interface work off the critical path and run UAT per workstream in parallel.</p>
+                <p><strong>Decision.</strong> Re-sequence. Cut the date-move conversation early with a written impact assessment, ran daily RAID triage with the partner's delivery lead, and front-loaded interface contracts so parallel testing could start before full integration.</p>
+                <p><strong>What it cost.</strong> Two lower-priority automation items shipped post go-live instead. That trade was agreed with the client in advance and in writing, rather than discovered at the end.</p>
+              </div>
+            </details>
           </div>
         </article>
 
@@ -458,7 +533,7 @@
             <div class="case-steps">
               <div>
                 <span class="step-label">Challenge</span>
-                <p>Stabilize production multi-model LLM chat and Dify-based AI platforms under strict telco restoration SLAs.</p>
+                <p>Stabilise production multi-model LLM chat and Dify-based AI platforms under telco restoration SLAs. The failing component is often a third-party model endpoint nobody on the team controls.</p>
               </div>
               <div>
                 <span class="step-label">Execution</span>
@@ -474,12 +549,21 @@
               <span>L2 Operations</span>
               <span>SLA Governance</span>
             </div>
+            <details class="case-dive">
+              <summary>How it actually went</summary>
+              <div class="case-dive-body">
+                <p><strong>Constraint.</strong> A &lt;2h restoration SLA on a platform whose model providers sit outside the team's control. Adding L2 headcount alone would not hit the clock.</p>
+                <p><strong>Options on the table.</strong> (1) Staff up L2 and absorb it. (2) Build runbooks and alert routing so first response is routine. (3) Renegotiate the SLA.</p>
+                <p><strong>Decision.</strong> Runbooks first. Classified incidents by failure domain (model endpoint, orchestration, integration, client), wrote a decision tree per class, and routed alerts straight to the owning tier.</p>
+                <p><strong>Result.</strong> Mean time to first action dropped enough to hold 99.95% for the month. The runbooks then became the BAU handover artefact: the ops team inherited a process, not tribal knowledge.</p>
+              </div>
+            </details>
           </div>
         </article>
 
         <article class="case-card" data-category="etrm">
           <div class="case-banner">
-            <span class="case-metric">~3 Weeks Faster &middot; 6 Global Clients</span>
+            <span class="case-metric">3 Weeks Faster &middot; 6 Global Clients</span>
             <span class="case-year">2019&ndash;2026</span>
           </div>
           <div class="case-body">
@@ -488,7 +572,7 @@
             <div class="case-steps">
               <div>
                 <span class="step-label">Challenge</span>
-                <p>Run 3+ concurrent rollouts for AES Corp, Neste, Vistra, CF Industries, BKW, and TEA across US/EU/APAC time zones.</p>
+                <p>Run 3+ concurrent rollouts for AES Corp, Neste, Vistra, CF Industries, BKW, and TEA across US/EU/APAC time zones, with small remote teams and no slack in the calendar.</p>
               </div>
               <div>
                 <span class="step-label">Execution</span>
@@ -496,7 +580,7 @@
               </div>
               <div class="step-impact">
                 <span class="step-label">Outcome</span>
-                <p>Cut average delivery timelines by ~3 weeks while reducing rework and scope creep.</p>
+                <p>Cut average delivery timelines by 3 weeks while reducing rework and scope creep.</p>
               </div>
             </div>
             <div class="inline-tags">
@@ -504,6 +588,15 @@
               <span>C# / SQL / Oracle</span>
               <span>Global Remote</span>
             </div>
+            <details class="case-dive">
+              <summary>How it actually went</summary>
+              <div class="case-dive-body">
+                <p><strong>Constraint.</strong> The expensive rework was never the build. It was discovering a requirement had been understood differently after the build started. With three clients in three time zones, each misunderstanding cost a full handover cycle.</p>
+                <p><strong>Options on the table.</strong> (1) Add more status meetings. (2) Push for bigger upfront design documents. (3) Force written acceptance criteria per work item before any build starts.</p>
+                <p><strong>Decision.</strong> Option 3, enforced as a gate. No item entered build without testable acceptance criteria, and I ran UAT with the client's actual traders rather than their proxy stakeholders.</p>
+                <p><strong>Result.</strong> 3 weeks off the average rollout, plus a reusable config and migration pattern I carried across clients.</p>
+              </div>
+            </details>
           </div>
         </article>
 
@@ -518,7 +611,7 @@
             <div class="case-steps">
               <div>
                 <span class="step-label">Challenge</span>
-                <p>Manufacturing calibration bottlenecks at EDMI and multi-module global firmware release coordination at Seiko Epson.</p>
+                <p>Manufacturing calibration bottlenecks at EDMI, and multi-module global firmware release coordination at Seiko Epson.</p>
               </div>
               <div>
                 <span class="step-label">Execution</span>
@@ -534,13 +627,63 @@
               <span>Firmware Delivery</span>
               <span>QA &amp; Production</span>
             </div>
+            <details class="case-dive">
+              <summary>How it actually went</summary>
+              <div class="case-dive-body">
+                <p><strong>Constraint.</strong> Calibration was serial by design: one device, one operator, one test rig. Throughput was capped by physics, not by effort.</p>
+                <p><strong>Options on the table.</strong> (1) Add operators and rigs. (2) Build a harness that drives many devices from one station. (3) Outsource calibration.</p>
+                <p><strong>Decision.</strong> Option 2. It was a software problem disguised as a staffing problem: the instruments could run concurrently, nobody had written the driver for it.</p>
+                <p><strong>Result.</strong> 48 devices in parallel, 3x throughput, and the same approach applied to batch firmware upgrades.</p>
+              </div>
+            </details>
           </div>
         </article>
       </div>
     </section>
 
+    <!-- ============================================================
+         SOCIAL PROOF: hidden until real quotes exist.
+         To publish: put 2 real quotes (with permission) into the two
+         cards below, then delete this comment wrapper AND renumber the
+         sections that follow (04 Recommendations, 05 Skills,
+         06 Credentials, 07 Contact).
+         Do not publish the placeholder cards.
+         ============================================================
+    <section id="recommendations" class="section container">
+      <div class="section-head">
+        <span class="section-kicker">04 / Recommendations</span>
+        <h2>What Teams Say</h2>
+      </div>
+
+      <div class="quotes-grid">
+        <figure class="quote-card is-placeholder">
+          <blockquote>
+            Paste a real 1&ndash;2 sentence quote here. Specific beats generic. Something
+            about how you handled a late dependency, a difficult stakeholder, or a go-live will
+            land harder than &ldquo;great to work with&rdquo;.
+          </blockquote>
+          <figcaption>
+            <span class="quote-name">Name</span>
+            <span class="quote-org">Role, Company</span>
+          </figcaption>
+        </figure>
+
+        <figure class="quote-card is-placeholder">
+          <blockquote>
+            Second quote, ideally from a different organisation and a different angle
+            (technical credibility vs. stakeholder management), so the two do not say the same thing.
+          </blockquote>
+          <figcaption>
+            <span class="quote-name">Name</span>
+            <span class="quote-org">Role, Company</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    -->
+
     <!-- Core Skills -->
-    <section id="skills" class="section container reveal">
+    <section id="skills" class="section container">
       <div class="section-head">
         <span class="section-kicker">04 / Core Competencies</span>
         <h2>PM Governance, Technical Stack &amp; Tools</h2>
@@ -640,7 +783,7 @@
     </section>
 
     <!-- Credentials -->
-    <section id="credentials" class="section container reveal">
+    <section id="credentials" class="section container">
       <div class="section-head">
         <span class="section-kicker">05 / Credentials</span>
         <h2>Certifications &amp; Education</h2>
@@ -697,17 +840,20 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section container reveal">
+    <section id="contact" class="section container">
       <div class="contact-banner">
         <span class="section-kicker">06 / Direct Contact</span>
         <h2>Hiring a Technical Project Manager or Delivery Lead?</h2>
         <p>
-          Available for on-site or hybrid roles in Jakarta, as well as global remote teams.
-          Reach out directly or download my full resume PDF.
+          Available for on-site or hybrid roles in Jakarta, and for global remote teams on EOR or
+          contractor arrangements. Reach out directly, or use the form below.
         </p>
         <div class="contact-actions">
-          <button class="btn btn-primary" id="copyEmailBtn" data-email="defady92@gmail.com">
-            Copy Email (defady92@gmail.com)
+          <a class="btn btn-primary" href="mailto:defady92@gmail.com?subject=Portfolio%20enquiry">
+            Email defady92@gmail.com
+          </a>
+          <button class="btn btn-secondary" id="copyEmailBtn" data-email="defady92@gmail.com">
+            Copy email
           </button>
           <a
             href="https://www.linkedin.com/in/defrian-supriady-54b35285/"
@@ -723,7 +869,7 @@
             id="waBtn"
             data-wa="ODA4NzE0MzEzNTgyNg=="
           >
-            Chat on WhatsApp &nearr;
+            WhatsApp &nearr;
           </button>
           <a
             href="assets/Defrian_Supriady_Resume.pdf"
@@ -734,13 +880,35 @@
           </a>
         </div>
         <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="cfName">Your name</label>
+            <input id="cfName" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-field">
+            <label for="cfEmail">Work email</label>
+            <input id="cfEmail" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-field form-field-wide">
+            <label for="cfMessage">Role or message</label>
+            <textarea id="cfMessage" name="message" rows="3" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="form-hint" id="formHint">Opens your mail app with the message prefilled. No account needed.</p>
+          </div>
+        </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>&copy; <span id="year"></span> Defrian Supriady &middot; Technical Project Manager</span>
+      <span>
+        &copy; <span id="year"></span> Defrian Supriady &middot; Technical Project Manager
+        <span class="footer-updated">Last updated <time datetime="2026-12">December 2026</time></span>
+      </span>
       <a href="#hero">Back to top &uarr;</a>
     </div>
   </footer>

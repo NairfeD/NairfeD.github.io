@@ -1,72 +1,100 @@
-// Theme toggle with localStorage persistence
+// ---------- Theme ----------
 const htmlEl = document.documentElement;
 const themeToggle = document.getElementById("themeToggle");
 
 function applyTheme(theme) {
   htmlEl.setAttribute("data-theme", theme);
   localStorage.setItem("porto-theme", theme);
+  if (themeToggle) themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
 }
 
-const savedTheme = localStorage.getItem("porto-theme") || "light";
-applyTheme(savedTheme);
+// Saved choice wins; otherwise follow the OS preference on first visit.
+const savedTheme = localStorage.getItem("porto-theme");
+const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+applyTheme(savedTheme || (systemPrefersDark ? "dark" : "light"));
 
-themeToggle.addEventListener("click", () => {
-  const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  applyTheme(next);
-});
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+  });
+}
 
-// Mobile menu toggle
+// ---------- Mobile menu ----------
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
-
-navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
-});
 
-// Case study category filter
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+// ---------- Case study filter ----------
 const filterBtns = document.querySelectorAll(".filter-btn");
 const caseCards = document.querySelectorAll(".case-card");
 
 filterBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
-    filterBtns.forEach((b) => b.classList.remove("active"));
+    filterBtns.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-pressed", "false");
+    });
     btn.classList.add("active");
+    btn.setAttribute("aria-pressed", "true");
 
     const filter = btn.dataset.filter;
     caseCards.forEach((card) => {
       const match = filter === "all" || card.dataset.category === filter;
       card.classList.toggle("hidden", !match);
+      // keep the details panel from staying open on a hidden card
+      if (!match) card.querySelector(".case-dive")?.removeAttribute("open");
+    });
+
+    if (reduceMotion) return;
+    let i = 0;
+    caseCards.forEach((card) => {
+      card.classList.remove("pop");
+      if (!card.classList.contains("hidden")) {
+        card.classList.add("in");
+        card.style.setProperty("--d", i++);
+        void card.offsetWidth;
+        card.classList.add("pop");
+      }
     });
   });
 });
 
-// Copy email button
+// ---------- Copy email ----------
 const copyEmailBtn = document.getElementById("copyEmailBtn");
 const copyFeedback = document.getElementById("copyFeedback");
 
-copyEmailBtn.addEventListener("click", async () => {
-  const email = copyEmailBtn.dataset.email;
-  try {
-    await navigator.clipboard.writeText(email);
-    copyFeedback.textContent = `Copied "${email}" to clipboard.`;
-  } catch {
-    copyFeedback.textContent = `Please copy manually: ${email}`;
-  }
-  setTimeout(() => {
-    copyFeedback.textContent = "";
-  }, 3000);
-});
+if (copyEmailBtn) {
+  copyEmailBtn.addEventListener("click", async () => {
+    const email = copyEmailBtn.dataset.email;
+    try {
+      await navigator.clipboard.writeText(email);
+      copyFeedback.textContent = `Copied "${email}" to clipboard.`;
+    } catch {
+      copyFeedback.textContent = `Please copy manually: ${email}`;
+    }
+    setTimeout(() => {
+      copyFeedback.textContent = "";
+    }, 3000);
+  });
+}
 
-// WhatsApp: number is stored encoded (reversed + base64) and only
-// assembled on click, so it never appears as plain text in the page.
+// ---------- WhatsApp ----------
+// Number is stored encoded (reversed + base64) and only assembled on click,
+// so it never appears as plain text in the page source.
 const waBtn = document.getElementById("waBtn");
 if (waBtn) {
   waBtn.addEventListener("click", () => {
@@ -78,7 +106,33 @@ if (waBtn) {
   });
 }
 
-// Active nav link on scroll
+// ---------- Contact form ----------
+// No backend: the form composes a mailto: so it always works.
+// To switch to a real endpoint, set the <form action> to a Formspree/Netlify
+// URL and replace this handler with a normal fetch() submit.
+const contactForm = document.getElementById("contactForm");
+const formHint = document.getElementById("formHint");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    if (!contactForm.reportValidity()) return;
+
+    const data = new FormData(contactForm);
+    const name = String(data.get("name") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    const message = String(data.get("message") || "").trim();
+
+    const subject = encodeURIComponent(`Portfolio enquiry — ${name || "Website"}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
+
+    window.location.href = `mailto:defady92@gmail.com?subject=${subject}&body=${body}`;
+    if (formHint) formHint.textContent = "Opening your mail app…";
+  });
+}
+
+// ---------- Active nav link on scroll ----------
 const navItems = document.querySelectorAll(".nav-links a");
 
 if ("IntersectionObserver" in window) {
@@ -98,10 +152,11 @@ if ("IntersectionObserver" in window) {
   document.querySelectorAll("main section[id]").forEach((sec) => navObserver.observe(sec));
 }
 
-// Footer year
-document.getElementById("year").textContent = new Date().getFullYear();
+// ---------- Footer year ----------
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// ================= Motion =================
+// ---------- Motion ----------
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Split hero name into words for the mask reveal
@@ -150,23 +205,27 @@ if (heroPhoto) {
 // Scroll progress bar
 const progressEl = document.getElementById("scrollProgress");
 let progressTicking = false;
+
 function updateProgress() {
   const max = document.documentElement.scrollHeight - window.innerHeight;
   const p = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
-  progressEl.style.setProperty("--progress", p.toFixed(4));
+  if (progressEl) progressEl.style.setProperty("--progress", p.toFixed(4));
   progressTicking = false;
 }
-window.addEventListener(
-  "scroll",
-  () => {
-    if (!progressTicking) {
-      progressTicking = true;
-      requestAnimationFrame(updateProgress);
-    }
-  },
-  { passive: true }
-);
-updateProgress();
+
+if (progressEl) {
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!progressTicking) {
+        progressTicking = true;
+        requestAnimationFrame(updateProgress);
+      }
+    },
+    { passive: true }
+  );
+  updateProgress();
+}
 
 // Scroll reveal (staggered within each group)
 const revealGroups = [
@@ -175,6 +234,7 @@ const revealGroups = [
   ".summary-sidebar",
   ".timeline-item",
   ".case-card",
+  ".quote-card",
   ".skill-panel",
   ".cred-panel",
   ".contact-banner",
@@ -236,20 +296,3 @@ if (!reduceMotion) {
   const kpiNums = document.querySelectorAll(".kpi-num");
   setTimeout(() => kpiNums.forEach(countUp), 1000);
 }
-
-// Re-animate case cards when the filter changes
-filterBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    if (reduceMotion) return;
-    let i = 0;
-    caseCards.forEach((card) => {
-      card.classList.remove("pop");
-      if (!card.classList.contains("hidden")) {
-        card.classList.add("in");
-        card.style.setProperty("--d", i++);
-        void card.offsetWidth;
-        card.classList.add("pop");
-      }
-    });
-  });
-});
