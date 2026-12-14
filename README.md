@@ -1,4 +1,4 @@
-# Defrian Supriady — Portfolio
+# Defrian Supriady - Portfolio
 
 Personal portfolio and online resume of **Defrian Supriady**, Technical Project Manager & Delivery Lead
 (enterprise software, Allegro CTRM/ETRM, Telco AdTech/MarTech, GenAI platforms).
